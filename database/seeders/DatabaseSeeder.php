@@ -249,5 +249,7 @@ Staff: line and catering updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
